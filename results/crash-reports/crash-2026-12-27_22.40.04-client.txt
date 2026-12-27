@@ -1,0 +1,205 @@
+---- Minecraft Crash Report ----
+// Don't be sad. I'll do better next time, I promise!
+
+Time: 2026-12-27 22:40:04
+Description: Firing Wurst event
+
+java.lang.NullPointerException: Cannot invoke "net.wurstclient.hacks.AntiAfkHack$RandomPathFinder.isDone()" because "this.pathFinder" is null
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.AntiAfkHack.onUpdate(AntiAfkHack.java:146) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.events.UpdateListener$UpdateEvent.fire(UpdateListener.java:27) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.AntiAfkHack.onUpdate(AntiAfkHack.java:146) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.events.UpdateListener$UpdateEvent.fire(UpdateListener.java:27) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+-- Affected event --
+Details:
+	Event class: net.wurstclient.events.UpdateListener$UpdateEvent
+Stacktrace:
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+
+
+-- Entity being ticked --
+Details:
+	Entity Type: minecraft:player (net.minecraft.client.player.LocalPlayer)
+	Entity ID: 1
+	Entity Name: Dev
+	Entity's Exact location: -5.53, 56.00, 9.50
+	Entity's Block location: World: (-6,56,9), Section: (at 10,8,9 in -1,3,0; chunk contains blocks -16,-64,0 to -1,319,15), Region: (-1,0; contains chunks -32,0 to -1,31, blocks -512,-64,0 to -1,319,511)
+	Entity's Momentum: 0.00, -0.08, 0.00
+	Entity's Passengers: []
+	Entity's Vehicle: null
+Stacktrace:
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+
+
+-- Uptime --
+Details:
+	JVM uptime: 85.829s
+	Wall uptime: 72.599s
+	High-res time: 84.901s
+	Client ticks: 1328 ticks / 66.400s
+Stacktrace:
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.fillReport(Minecraft.java:2409) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:982) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:938) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
+	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
+	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
+
+
+-- Affected level --
+Details:
+	All players: 1 total; LocalPlayer{name=Dev, id=1, pos=(-5.534654100993711, 56.0, 9.5), mode=CREATIVE, permission=permission level: OWNERS}
+	Chunk stats: 289, 157
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (0,56,0), Section: (at 0,8,0 in 0,3,0; chunk contains blocks 0,-64,0 to 15,319,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
+	Level time: 1020 game time, 0 day time
+	Server brand: neoforge
+	Server type: Integrated singleplayer server
+	Tracked entity count: 1
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla, mod_resources, mod/wurst, mod/neoforge
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.11
+	Minecraft Version ID: 1.21.11
+	Operating System: Linux (amd64) version 7.0.0-1024-azure
+	Java Version: 21.0.13.1, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 535408432 bytes (510 MiB) / 880803840 bytes (840 MiB) up to 4190109696 bytes (3996 MiB)
+	CPUs: 4
+	Processor Vendor: AuthenticAMD
+	Processor Name: AMD EPYC 9V45 96-Core Processor
+	Identifier: AuthenticAMD Family 26 Model 2 Stepping 1
+	Microarchitecture: unknown
+	Frequency (GHz): -0.00
+	Number of physical packages: 1
+	Number of physical CPUs: 2
+	Number of logical CPUs: 4
+	Graphics card #0 name: hyperv_drmdrmfb
+	Graphics card #0 vendor: unknown
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Virtual memory max (MiB): 11063.50
+	Virtual memory used (MiB): 3641.50
+	Swap memory total (MiB): 3072.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 86494.73, total: 147813.48
+	Space in storage for workdir (MiB): available: 86494.73, total: 147813.48
+	JVM Flags: 0 total; 
+	Debug Flags: 0 total; 
+	Launched Version: 21.11.48
+	Backend library: LWJGL version 3.3.3+5
+	Backend API: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.6 (Core Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
+	Window size: 854x480
+	GFLW Platform: x11
+	Render Extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+	GL debug messages: 
+	Is Modded: Definitely; Client brand changed to 'neoforge'; Server brand changed to 'neoforge'
+	Universe: 400921fb54442d18
+	Type: Integrated Server (map_client.txt)
+	Transparency: regular
+	Render Distance: 5/5 chunks
+	Resource Packs: vanilla, mod_resources, mod/wurst, mod/neoforge (incompatible)
+	Current Language: en_us
+	Locale: en
+	System encoding: UTF-8
+	File encoding: UTF-8
+	CPU: 4x AMD EPYC 9V45 96-Core Processor
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Dev'/1, l='ServerLevel[New World]', x=-5.53, y=56.00, z=9.50]]
+	Active Data Packs: vanilla, mod_data, mod/wurst, mod/neoforge
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla, mod/neoforge, mod/wurst, mod_data
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: 2173451954875644803
+	Suppressed Exceptions: ~~NONE~~
+	Class Processors: 
+		00.00%: neoforge:neoforge_dev_dist_cleaner
+		00.00%: neoforge:computing_frames (marker)
+		00.00%: neoforge:runtime_enum_extender
+		04.50%: neoforge:access_transformer
+		00.66%: neoforge:mixin
+		00.00%: neoforge:simple_processors_default (marker)
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.biome.biome
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.flowerpotblock
+		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.levelgen.structure.structure
+		00.26%: neoforge.coremods:method_redirector
+	Mod List: 
+		neoforge-21.11.48-client-extra-aka-minecraft-resou|Minecraft                     |minecraft                     |1.21.11             |Manifest: NOSIGNATURE
+		neoforge-21.11.48.jar                             |NeoForge                      |neoforge                      |21.11.48            |Manifest: NOSIGNATURE
+		main                                              |Wurst Client (unofficial NeoFo|wurst                         |7.58-MC1.21.11      |Manifest: NOSIGNATURE
+	Crash Report UUID: b47ee11c-1416-4592-9e03-28d73423ec10
+	FML: 10.0.36
+	NeoForge: 21.11.48

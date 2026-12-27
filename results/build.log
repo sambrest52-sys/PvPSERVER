@@ -23,12 +23,12 @@ Creating Minecraft artifacts without recompilation.
 Loaded 127 artifacts from /home/runner/work/PvPSERVER/PvPSERVER/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
 [1m*** Started working on [4mdownloadJson[23;0m[23;0m
  [1m[92m✓[23;0m Completed [4mdownloadJson[23;0m in 0.02s
-[1m*** Started working on [4mdownloadServer[23;0m[23;0m
 [1m*** Started working on [4mdownloadClientMappings[23;0m[23;0m
 [1m*** Started working on [4mdownloadClient[23;0m[23;0m
- [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.02s
- [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
+[1m*** Started working on [4mdownloadServer[23;0m[23;0m
  [1m[92m✓[23;0m Completed [4mdownloadClientMappings[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadClient[23;0m in 0.03s
+ [1m[92m✓[23;0m Completed [4mdownloadServer[23;0m in 0.03s
 [1m*** Started working on [4mmergeMappings[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mmergeMappings[23;0m in 0.00s
 [1m*** Started working on [4mextractServer[23;0m[23;0m
@@ -49,7 +49,7 @@ Loaded 127 artifacts from /home/runner/work/PvPSERVER/PvPSERVER/build/tmp/create
  [1m[92m♻[23;0m Used cache of [4mapplyDevTransforms[23;0m in 0.00s
 [1m*** Started working on [4mbinaryWithNeoForge[23;0m[23;0m
  [1m[92m♻[23;0m Used cache of [4mbinaryWithNeoForge[23;0m in 0.00s
-Total runtime: 1.23s
+Total runtime: 1.38s
 
 
 > Task :compileJava FROM-CACHE
