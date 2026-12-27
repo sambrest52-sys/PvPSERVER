@@ -1,50 +1,50 @@
-[27Dec2026 22:09:53.136] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 76ms
-[27Dec2026 22:09:53.143] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 10.0.36 (CLIENT in DEV)
-[27Dec2026 22:09:53.143] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: /home/runner/work/PvPSERVER/PvPSERVER/run
-[27Dec2026 22:09:53.178] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 90) in 15ms
-[27Dec2026 22:09:53.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
-[27Dec2026 22:09:53.179] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/10.0.36/f72ab4d3e755fe736829883d90430a281527aca/loader-10.0.36.jar
-[27Dec2026 22:09:53.180] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/10.0.36/dbd0e11d545443f602addede111c39d9639708f9/earlydisplay-10.0.36.jar
-[27Dec2026 22:09:53.183] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
-[27Dec2026 22:09:59.305] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
-[27Dec2026 22:09:59.337] [fml-loadingscreen/INFO] [net.neoforged.fml.earlydisplay.render.LoadingScreenRenderer/]: GL info: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.6 (Core Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
-[27Dec2026 22:09:59.373] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator/CORE]: Got mod coordinates wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/classes/java/main:wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/resources/main from env
-[27Dec2026 22:09:59.470] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
-[27Dec2026 22:09:59.472] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+[27Dec2026 22:26:49.123] [main/INFO] [net.neoforged.fml.startup.Entrypoint/]: JVM Uptime at startup: 79ms
+[27Dec2026 22:26:49.130] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Starting FancyModLoader version 10.0.36 (CLIENT in DEV)
+[27Dec2026 22:26:49.130] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Game directory: /home/runner/work/PvPSERVER/PvPSERVER/run
+[27Dec2026 22:26:49.163] [main/INFO] [net.neoforged.fml.loading.EarlyServiceDiscovery/]: Found 2 early service jars (out of 90) in 14ms
+[27Dec2026 22:26:49.163] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Early Services:
+[27Dec2026 22:26:49.164] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/10.0.36/f72ab4d3e755fe736829883d90430a281527aca/loader-10.0.36.jar
+[27Dec2026 22:26:49.164] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/10.0.36/dbd0e11d545443f602addede111c39d9639708f9/earlydisplay-10.0.36.jar
+[27Dec2026 22:26:49.168] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[27Dec2026 22:26:51.943] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[27Dec2026 22:26:51.980] [fml-loadingscreen/INFO] [net.neoforged.fml.earlydisplay.render.LoadingScreenRenderer/]: GL info: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.6 (Core Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
+[27Dec2026 22:26:52.004] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.InDevFolderLocator/CORE]: Got mod coordinates wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/classes/java/main:wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/resources/main from env
+[27Dec2026 22:26:52.101] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[27Dec2026 22:26:52.103] [ForkJoinPool.commonPool-worker-2/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
      Mod List:
 		Name Version (Mod Id)
 
 		Minecraft 1.21.11 (minecraft)
 		NeoForge 21.11.48 (neoforge)
 		Wurst Client (unofficial NeoForge port) 7.58-MC1.21.11 (wurst)
-[27Dec2026 22:09:59.766] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=FML Env=CLIENT
-[27Dec2026 22:09:59.794] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
-[27Dec2026 22:09:59.797] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - /home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar > net.neoforged.neoforge-coremods-21.11.48.jar
-[27Dec2026 22:09:59.883] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
+[27Dec2026 22:26:52.333] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=FML Env=CLIENT
+[27Dec2026 22:26:52.379] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Loading FML Plugins:
+[27Dec2026 22:26:52.384] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]:  - /home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar > net.neoforged.neoforge-coremods-21.11.48.jar
+[27Dec2026 22:26:52.479] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Building game content classloader:
  - minecraft (composite(jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48-client-extra-aka-minecraft-resources.jar), filtered(jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar))))
  - mixinextras.neoforge (jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar > mixinextras-neoforge-0.5.3.jar))
  - neoforge (composite(filtered(jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar))))
  - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
  - wurst (composite(folder(/home/runner/work/PvPSERVER/PvPSERVER/build/classes/java/main), folder(/home/runner/work/PvPSERVER/PvPSERVER/build/resources/main)))
-[27Dec2026 22:09:59.911] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 43ms
-[27Dec2026 22:10:00.428] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/RenderSectionManager (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.RenderSectionManager)
-[27Dec2026 22:10:00.434] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/model/AbstractBlockRenderContext (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.model.AbstractBlockRenderContext)
-[27Dec2026 22:10:00.434] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/BlockRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.BlockRenderer)
-[27Dec2026 22:10:00.435] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/DefaultFluidRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.DefaultFluidRenderer)
-[27Dec2026 22:10:01.407] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 290 Datafixer optimizations took 349 milliseconds
-[27Dec2026 22:10:01.659] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
-[27Dec2026 22:10:05.923] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[27Dec2026 22:10:05.925] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[27Dec2026 22:10:05.927] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[27Dec2026 22:10:05.929] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[27Dec2026 22:10:05.930] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[27Dec2026 22:10:05.932] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [waypoint, modify, waypoint, color, reset] and [waypoint, modify, waypoint, color, color] with inputs: [reset]
-[27Dec2026 22:10:05.998] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.11.48, for MC 1.21.11
-[27Dec2026 22:10:06.591] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
-[27Dec2026 22:10:06.991] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
-[27Dec2026 22:10:07.112] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
-[27Dec2026 22:10:07.335] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Using optional rendering extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
-[27Dec2026 22:10:07.908] [Render thread/ERROR] [com.mojang.text2speech.Narrator/]: Error while loading the narrator
+[27Dec2026 22:26:52.491] [main/INFO] [net.neoforged.fml.loading.FMLLoader/]: Built game content classloader in 19ms
+[27Dec2026 22:26:53.182] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/RenderSectionManager (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.RenderSectionManager)
+[27Dec2026 22:26:53.192] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/model/AbstractBlockRenderContext (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.model.AbstractBlockRenderContext)
+[27Dec2026 22:26:53.193] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/BlockRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.BlockRenderer)
+[27Dec2026 22:26:53.194] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/DefaultFluidRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.DefaultFluidRenderer)
+[27Dec2026 22:26:54.223] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 290 Datafixer optimizations took 331 milliseconds
+[27Dec2026 22:26:54.471] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[27Dec2026 22:26:59.094] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Dec2026 22:26:59.096] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Dec2026 22:26:59.099] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[27Dec2026 22:26:59.100] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[27Dec2026 22:26:59.101] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[27Dec2026 22:26:59.103] [main/WARN] [net.minecraft.commands.Commands/]: Ambiguity between arguments [waypoint, modify, waypoint, color, reset] and [waypoint, modify, waypoint, color, color] with inputs: [reset]
+[27Dec2026 22:26:59.180] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.11.48, for MC 1.21.11
+[27Dec2026 22:26:59.845] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[27Dec2026 22:27:00.318] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[27Dec2026 22:27:00.449] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[27Dec2026 22:27:00.667] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Using optional rendering extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+[27Dec2026 22:27:01.356] [Render thread/ERROR] [com.mojang.text2speech.Narrator/]: Error while loading the narrator
 com.mojang.text2speech.Narrator$InitializeException: Failed to load library flite
 	at com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:81) ~[text2speech-1.18.11.jar:?]
 	at com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.18.11.jar:?]
@@ -77,11 +77,11 @@ Native library (linux-x86-64/libflite.so) not found in resource path (/home/runn
 		at com.sun.jna.Native.extractFromResourcePath(Native.java:1141)
 		at com.sun.jna.NativeLibrary.loadLibrary(NativeLibrary.java:297) ~[jna-5.17.0.jar:5.17.0 (b0)]
 		... 12 more
-[27Dec2026 22:10:07.948] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/wurst, mod/neoforge
-[27Dec2026 22:10:08.505] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-17.0.01.hex, loading
-[27Dec2026 22:10:08.509] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_pua-17.0.01.hex, loading
-[27Dec2026 22:10:08.716] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-17.0.01.hex, loading
-[27Dec2026 22:10:10.248] [Render thread/ERROR] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Error starting SoundSystem. Turning off sounds & music
+[27Dec2026 22:27:01.391] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources, mod/wurst, mod/neoforge
+[27Dec2026 22:27:02.141] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_pua-17.0.01.hex, loading
+[27Dec2026 22:27:02.144] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-17.0.01.hex, loading
+[27Dec2026 22:27:02.364] [resourceLoad/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-17.0.01.hex, loading
+[27Dec2026 22:27:03.830] [Render thread/ERROR] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Error starting SoundSystem. Turning off sounds & music
 java.lang.IllegalStateException: Failed to open OpenAL device
 	at TRANSFORMER/minecraft@1.21.11/com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:202) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?]
 	at TRANSFORMER/minecraft@1.21.11/com.mojang.blaze3d.audio.Library.init(Library.java:71) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?]
@@ -104,38 +104,69 @@ java.lang.IllegalStateException: Failed to open OpenAL device
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
 	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?]
-[27Dec2026 22:10:10.249] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
-[27Dec2026 22:10:10.336] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
-[27Dec2026 22:10:10.337] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
-[27Dec2026 22:10:10.356] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
-[27Dec2026 22:10:10.370] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
-[27Dec2026 22:10:10.372] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
-[27Dec2026 22:10:10.535] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
-[27Dec2026 22:10:10.536] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
-[27Dec2026 22:10:10.537] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
-[27Dec2026 22:10:10.538] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
-[27Dec2026 22:10:10.539] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
-[27Dec2026 22:10:10.554] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
-[27Dec2026 22:10:10.563] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
-[27Dec2026 22:10:10.564] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/signs.png-atlas
-[27Dec2026 22:10:10.564] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
-[27Dec2026 22:10:10.691] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
-[27Dec2026 22:10:15.381] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.DirectJoinServerScreen
-[27Dec2026 22:10:15.383] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen
-[27Dec2026 22:10:15.387] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.renderer.feature.NameTagFeatureRenderer$Storage
-[27Dec2026 22:10:15.390] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.resolver.ServerNameResolver
-[27Dec2026 22:10:15.392] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen
-[27Dec2026 22:10:15.395] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.renderer.ItemBlockRenderTypes
-[27Dec2026 22:10:15.398] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientHandshakePacketListenerImpl
-[27Dec2026 22:10:15.402] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl
-[27Dec2026 22:10:15.407] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientPacketListener
-[27Dec2026 22:10:15.426] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.DisconnectedScreen
-[27Dec2026 22:10:15.431] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.world.attribute.EnvironmentAttributeSystem
-[27Dec2026 22:10:15.434] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.components.CommandSuggestions
-[27Dec2026 22:10:15.439] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.MultiPlayerGameMode
-[27Dec2026 22:10:15.446] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.achievement.StatsScreen
-[27Dec2026 22:10:15.449] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.options.controls.KeyBindsList
-[27Dec2026 22:10:17.530] [Render thread/WARN] [net.minecraft.server.MinecraftServer/]: Missing data pack tests
-[27Dec2026 22:10:19.094] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1470 recipes
-[27Dec2026 22:10:19.102] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1584 advancements
-[27Dec2026 22:10:19.104] [Render thread/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[27Dec2026 22:27:03.836] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[27Dec2026 22:27:03.934] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[27Dec2026 22:27:03.936] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
+[27Dec2026 22:27:03.961] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[27Dec2026 22:27:03.978] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[27Dec2026 22:27:03.981] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[27Dec2026 22:27:04.177] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[27Dec2026 22:27:04.178] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[27Dec2026 22:27:04.179] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[27Dec2026 22:27:04.181] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
+[27Dec2026 22:27:04.182] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[27Dec2026 22:27:04.199] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[27Dec2026 22:27:04.209] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[27Dec2026 22:27:04.210] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/signs.png-atlas
+[27Dec2026 22:27:04.211] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[27Dec2026 22:27:04.405] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[27Dec2026 22:27:09.125] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.DirectJoinServerScreen
+[27Dec2026 22:27:09.128] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen
+[27Dec2026 22:27:09.133] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.renderer.feature.NameTagFeatureRenderer$Storage
+[27Dec2026 22:27:09.137] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.resolver.ServerNameResolver
+[27Dec2026 22:27:09.139] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen
+[27Dec2026 22:27:09.142] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.renderer.ItemBlockRenderTypes
+[27Dec2026 22:27:09.145] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientHandshakePacketListenerImpl
+[27Dec2026 22:27:09.148] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl
+[27Dec2026 22:27:09.153] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientPacketListener
+[27Dec2026 22:27:09.173] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.DisconnectedScreen
+[27Dec2026 22:27:09.179] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.world.attribute.EnvironmentAttributeSystem
+[27Dec2026 22:27:09.182] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.components.CommandSuggestions
+[27Dec2026 22:27:09.187] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.multiplayer.MultiPlayerGameMode
+[27Dec2026 22:27:09.192] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.achievement.StatsScreen
+[27Dec2026 22:27:09.195] [Render thread/INFO] [mixin.audit/]: Force-loading class net.minecraft.client.gui.screens.options.controls.KeyBindsList
+[27Dec2026 22:27:11.285] [Render thread/WARN] [net.minecraft.server.MinecraftServer/]: Missing data pack tests
+[27Dec2026 22:27:12.922] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 1470 recipes
+[27Dec2026 22:27:12.931] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 1584 advancements
+[27Dec2026 22:27:12.934] [Render thread/INFO] [net.neoforged.neoforge.common.crafting.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[27Dec2026 22:27:17.191] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.21.11
+[27Dec2026 22:27:17.191] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[27Dec2026 22:27:17.402] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Selecting global world spawn...
+[27Dec2026 22:27:17.940] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Loading 0 persistent chunks...
+[27Dec2026 22:27:17.940] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 16%
+[27Dec2026 22:27:17.947] [Server thread/INFO] [net.neoforged.neoforge.server.permission.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[27Dec2026 22:27:18.484] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Loading 48 chunks for player spawn...
+[27Dec2026 22:27:18.484] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 16%
+[27Dec2026 22:27:18.506] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 16%
+[27Dec2026 22:27:18.953] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Preparing spawn area: 58%
+[27Dec2026 22:27:19.101] [Server thread/INFO] [net.minecraft.server.level.progress.LoggingLevelLoadListener/]: Time elapsed: 1699 ms
+[27Dec2026 22:27:19.365] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:398cc715] logged in with entity id 1 at (3.5, 56.0, 6.5)
+[27Dec2026 22:27:19.460] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
+[27Dec2026 22:27:19.625] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 5, from 10
+[27Dec2026 22:27:19.635] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 5, from 0
+[27Dec2026 22:27:19.689] [Render thread/WARN] [net.minecraft.client.multiplayer.ClientPacketListener/]: Ignoring chat session from Dev due to missing Services public key
+[27Dec2026 22:27:19.692] [Render thread/INFO] [net.minecraft.advancements.AdvancementTree/]: Loaded 2 advancements
+[27Dec2026 22:27:19.873] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[27Dec2026 22:27:20.547] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[27Dec2026 22:27:20.793] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[27Dec2026 22:27:21.049] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Chunk Sections UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[27Dec2026 22:27:21.244] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[27Dec2026 22:27:21.571] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Chunk Sections UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[27Dec2026 22:27:21.753] [Render thread/INFO] [net.minecraft.client.renderer.DynamicUniformStorage/]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[27Dec2026 22:27:43.598] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: ########## GL ERROR ##########
+[27Dec2026 22:27:43.598] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: @ Render
+[27Dec2026 22:27:43.598] [Render thread/ERROR] [com.mojang.blaze3d.platform.Window/]: 65547: X11: Standard cursor shape unavailable
+[27Dec2026 22:27:43.652] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[27Dec2026 22:27:43.672] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[27Dec2026 22:27:43.685] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[27Dec2026 22:27:43.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
