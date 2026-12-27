@@ -3,8 +3,10 @@ Calculating task graph as no cached configuration is available for tasks: runCli
 > Configure project :
 Creating Minecraft artifacts without recompilation.
 
-> Task :processResources UP-TO-DATE
 > Task :createMinecraftArtifacts UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :compileJava
+> Task :classes
 
 > Task :downloadAssets
 Loaded 127 artifacts from /home/runner/work/PvPSERVER/PvPSERVER/build/tmp/downloadAssets/nfrt_artifact_manifest.properties
@@ -13,61 +15,59 @@ Using Minecraft asset root: /home/runner/.gradle/caches/neoformruntime/assets
   ↓ https://piston-meta.mojang.com/v1/packages/8506eefcca7fa2cb44c4b5cb34f9ddb32611df6a/29.json
 
 > Task :prepareClientRun
-> Task :compileJava
-> Task :classes
 
 > Task :runClient
-2026-12-27T22:38:38.360343967Z main WARN Advanced terminal features are not available in this environment
-[22:38:38] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 100ms
-[22:38:38] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 10.0.36 (CLIENT in DEV)
-[22:38:38] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /home/runner/work/PvPSERVER/PvPSERVER/run
-[22:38:38] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 90) in 23ms
-[22:38:38] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
-[22:38:38] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/10.0.36/f72ab4d3e755fe736829883d90430a281527aca/loader-10.0.36.jar
-[22:38:38] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/10.0.36/dbd0e11d545443f602addede111c39d9639708f9/earlydisplay-10.0.36.jar
-[22:38:38] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
-[22:38:42] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
-[22:38:42] [fml-loadingscreen/INFO] [ne.ne.fm.ea.re.LoadingScreenRenderer/]: GL info: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.6 (Core Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
-[22:38:42] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/classes/java/main:wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/resources/main from env
-[22:38:42] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
-[22:38:42] [ForkJoinPool.commonPool-worker-1/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
+2026-12-27T22:41:50.283299728Z main WARN Advanced terminal features are not available in this environment
+[22:41:50] [main/INFO] [ne.ne.fm.st.Entrypoint/]: JVM Uptime at startup: 85ms
+[22:41:50] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Starting FancyModLoader version 10.0.36 (CLIENT in DEV)
+[22:41:50] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Game directory: /home/runner/work/PvPSERVER/PvPSERVER/run
+[22:41:50] [main/INFO] [ne.ne.fm.lo.EarlyServiceDiscovery/]: Found 2 early service jars (out of 90) in 15ms
+[22:41:50] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Early Services:
+[22:41:50] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/loader/10.0.36/f72ab4d3e755fe736829883d90430a281527aca/loader-10.0.36.jar
+[22:41:50] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/.gradle/caches/modules-2/files-2.1/net.neoforged.fancymodloader/earlydisplay/10.0.36/dbd0e11d545443f602addede111c39d9639708f9/earlydisplay-10.0.36.jar
+[22:41:50] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[22:41:51] [fml-loadingscreen/INFO] [ne.ne.fm.ea.re.LoadingScreenRenderer/]: GL info: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.6 (Core Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
+[22:41:51] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.lo.GameLocator/]: Detected a joined NeoForge and Minecraft configuration. Applying filtering...
+[22:41:51] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.lo.InDevFolderLocator/CORE]: Got mod coordinates wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/classes/java/main:wurst%%/home/runner/work/PvPSERVER/PvPSERVER/build/resources/main from env
+[22:41:51] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[22:41:51] [ForkJoinPool.commonPool-worker-2/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]: 
      Mod List:
 		Name Version (Mod Id)
 
 		Minecraft 1.21.11 (minecraft)
 		NeoForge 21.11.48 (neoforge)
 		Wurst Client (unofficial NeoForge port) 7.58-MC1.21.11 (wurst)
-[22:38:43] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=FML Env=CLIENT
-[22:38:43] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
-[22:38:43] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar > net.neoforged.neoforge-coremods-21.11.48.jar
-[22:38:43] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
+[22:41:51] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=FML Env=CLIENT
+[22:41:51] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Loading FML Plugins:
+[22:41:51] [main/INFO] [ne.ne.fm.lo.FMLLoader/]:  - /home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar > net.neoforged.neoforge-coremods-21.11.48.jar
+[22:41:51] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Building game content classloader:
  - minecraft (composite(jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48-client-extra-aka-minecraft-resources.jar), filtered(jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar))))
  - mixinextras.neoforge (jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar > mixinextras-neoforge-0.5.3.jar))
  - neoforge (composite(filtered(jar(/home/runner/work/PvPSERVER/PvPSERVER/build/moddev/artifacts/neoforge-21.11.48.jar))))
  - net.neoforged.fml.generated (empty(VirtualJar/net.neoforged.fml.generated))
  - wurst (composite(folder(/home/runner/work/PvPSERVER/PvPSERVER/build/classes/java/main), folder(/home/runner/work/PvPSERVER/PvPSERVER/build/resources/main)))
-[22:38:43] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 22ms
-[22:38:43] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/RenderSectionManager (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.RenderSectionManager)
-[22:38:43] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/model/AbstractBlockRenderContext (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.model.AbstractBlockRenderContext)
-[22:38:43] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/BlockRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.BlockRenderer)
-[22:38:43] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/DefaultFluidRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.DefaultFluidRenderer)
-[22:38:45] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 290 Datafixer optimizations took 433 milliseconds
-[22:38:45] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
-[22:38:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[22:38:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[22:38:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[22:38:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[22:38:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[22:38:50] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [waypoint, modify, waypoint, color, reset] and [waypoint, modify, waypoint, color, color] with inputs: [reset]
-[22:38:50] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.11.48, for MC 1.21.11
-[22:38:51] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[22:41:51] [main/INFO] [ne.ne.fm.lo.FMLLoader/]: Built game content classloader in 27ms
+[22:41:52] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/RenderSectionManager (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.RenderSectionManager)
+[22:41:52] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/model/AbstractBlockRenderContext (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.model.AbstractBlockRenderContext)
+[22:41:52] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/BlockRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.BlockRenderer)
+[22:41:52] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/render/chunk/compile/pipeline/DefaultFluidRenderer (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.render.chunk.compile.pipeline.DefaultFluidRenderer)
+[22:41:53] [Datafixer Bootstrap/INFO] [mojang/DataFixerBuilder]: 290 Datafixer optimizations took 478 milliseconds
+[22:41:53] [pool-6-thread-1/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[22:41:57] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[22:41:57] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[22:41:57] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[22:41:57] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[22:41:57] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[22:41:57] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [waypoint, modify, waypoint, color, reset] and [waypoint, modify, waypoint, color, color] with inputs: [reset]
+[22:41:57] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.11.48, for MC 1.21.11
+[22:41:58] [Render thread/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
 Starting Wurst Client...
 Generating RSA keypair.
 Generating AES key.
-[22:38:51] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
-[22:38:51] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
-[22:38:52] [Render thread/INFO] [minecraft/Minecraft]: Using optional rendering extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
-[22:38:52] [Render thread/ERROR] [mojang/Narrator]: Error while loading the narrator
+[22:41:58] [Render thread/INFO] [minecraft/Minecraft]: Setting user: Dev
+[22:41:58] [Render thread/INFO] [minecraft/Minecraft]: Backend library: LWJGL version 3.3.3+5
+[22:41:58] [Render thread/INFO] [minecraft/Minecraft]: Using optional rendering extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
+[22:41:59] [Render thread/ERROR] [mojang/Narrator]: Error while loading the narrator
 com.mojang.text2speech.Narrator$InitializeException: Failed to load library flite
 	at com.mojang.text2speech.NarratorLinux$FliteLibrary.loadNative(NarratorLinux.java:81) ~[text2speech-1.18.11.jar:?] {}
 	at com.mojang.text2speech.NarratorLinux.<init>(NarratorLinux.java:18) ~[text2speech-1.18.11.jar:?] {}
@@ -133,10 +133,10 @@ Native library (linux-x86-64/libflite.so) not found in resource path (/home/runn
 		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
 		at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
 		at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-[22:38:52] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/wurst, mod/neoforge
-[22:38:53] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-17.0.01.hex, loading
-[22:38:53] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_pua-17.0.01.hex, loading
-[22:38:53] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-17.0.01.hex, loading
+[22:41:59] [Render thread/INFO] [minecraft/ReloadableResourceManager]: Reloading ResourceManager: vanilla, mod_resources, mod/wurst, mod/neoforge
+[22:42:00] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_all_no_pua-17.0.01.hex, loading
+[22:42:00] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_pua-17.0.01.hex, loading
+[22:42:00] [resourceLoad/INFO] [minecraft/UnihexProvider]: Found unifont_jp_patch-17.0.01.hex, loading
 ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
 ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: No such file or directory
 ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
@@ -153,7 +153,7 @@ ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
 ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
 ALSA lib conf.c:5734:(snd_config_expand) [error.core] Evaluate error: No such file or directory
 ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
-[22:38:55] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
+[22:42:01] [Render thread/ERROR] [minecraft/SoundEngine]: Error starting SoundSystem. Turning off sounds & music
 java.lang.IllegalStateException: Failed to open OpenAL device
 	at TRANSFORMER/minecraft@1.21.11/com.mojang.blaze3d.audio.Library.openDeviceOrFallback(Library.java:202) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
 	at TRANSFORMER/minecraft@1.21.11/com.mojang.blaze3d.audio.Library.init(Library.java:71) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
@@ -176,105 +176,106 @@ java.lang.IllegalStateException: Failed to open OpenAL device
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
 	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-[22:38:55] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
-[22:38:55] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
-[22:38:55] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
-[22:38:55] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
-[22:38:55] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
-[22:38:55] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/signs.png-atlas
-[22:38:56] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
-[22:38:56] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x128x0 minecraft:textures/atlas/decorated_pot.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x1024x0 minecraft:textures/atlas/armor_trims.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/shield_patterns.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 2048x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/chest.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 256x128x0 minecraft:textures/atlas/celestials.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/banner_patterns.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/beds.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x512x0 minecraft:textures/atlas/items.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 128x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x256x0 minecraft:textures/atlas/signs.png-atlas
+[22:42:01] [Render thread/INFO] [minecraft/TextureAtlas]: Created: 512x512x0 minecraft:textures/atlas/shulker_boxes.png-atlas
+[22:42:02] [Render thread/INFO] [ne.ne.ne.cl.en.an.js.AnimationLoader/]: Loaded 0 entity animations
 [SMOKE] title screen ok
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.DirectJoinServerScreen
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.renderer.feature.NameTagFeatureRenderer$Storage
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.resolver.ServerNameResolver
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.renderer.ItemBlockRenderTypes
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientHandshakePacketListenerImpl
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientPacketListener
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.DisconnectedScreen
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.world.attribute.EnvironmentAttributeSystem
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.components.CommandSuggestions
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.MultiPlayerGameMode
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.achievement.StatsScreen
-[22:39:01] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.options.controls.KeyBindsList
+[SMOKE] translation: Prevents you from getting pushed by water.
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.DirectJoinServerScreen
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.renderer.feature.NameTagFeatureRenderer$Storage
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.resolver.ServerNameResolver
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.inventory.AbstractSignEditScreen
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.renderer.ItemBlockRenderTypes
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientHandshakePacketListenerImpl
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientCommonPacketListenerImpl
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.ClientPacketListener
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.DisconnectedScreen
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.world.attribute.EnvironmentAttributeSystem
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.components.CommandSuggestions
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.multiplayer.MultiPlayerGameMode
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.achievement.StatsScreen
+[22:42:06] [Render thread/INFO] [mi.audit/]: Force-loading class net.minecraft.client.gui.screens.options.controls.KeyBindsList
 [SMOKE] mixin audit done
 [SMOKE] creating world
-[22:39:03] [Render thread/WARN] [minecraft/MinecraftServer]: Missing data pack tests
-[22:39:04] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1470 recipes
-[22:39:04] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1584 advancements
-[22:39:04] [Render thread/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[22:42:08] [Render thread/WARN] [minecraft/MinecraftServer]: Missing data pack tests
+[22:42:10] [Render thread/INFO] [minecraft/RecipeManager]: Loaded 1470 recipes
+[22:42:10] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 1584 advancements
+[22:42:10] [Render thread/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
 [SMOKE] pressing create
-[22:39:09] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.11
-[22:39:09] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
-[22:39:09] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Selecting global world spawn...
-[22:39:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 0 persistent chunks...
-[22:39:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
-[22:39:10] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
-[22:39:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 47 chunks for player spawn...
-[22:39:10] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
-[22:39:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
-[22:39:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
-[22:39:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 57%
-[22:39:11] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 2195 ms
-[22:39:11] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:6f045120] logged in with entity id 1 at (-5.5, 56.0, 9.5)
-[22:39:12] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
-[22:39:12] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from Dev due to missing Services public key
-[22:39:12] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 5, from 10
-[22:39:12] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
-[22:39:12] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 5, from 0
-[22:39:12] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
-[22:39:13] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
-[22:39:14] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 8.
-[22:39:14] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[22:42:14] [Server thread/INFO] [minecraft/IntegratedServer]: Starting integrated minecraft server version 1.21.11
+[22:42:14] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[22:42:14] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Selecting global world spawn...
+[22:42:15] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 0 persistent chunks...
+[22:42:15] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[22:42:15] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[22:42:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Loading 47 chunks for player spawn...
+[22:42:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[22:42:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 16%
+[22:42:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Preparing spawn area: 20%
+[22:42:16] [Server thread/INFO] [minecraft/LoggingLevelLoadListener]: Time elapsed: 1850 ms
+[22:42:16] [Server thread/INFO] [minecraft/PlayerList]: Dev[local:E:dba3ad83] logged in with entity id 1 at (-6.5, 56.0, -1.5)
+[22:42:16] [Server thread/INFO] [minecraft/MinecraftServer]: Dev joined the game
+[22:42:16] [Server thread/INFO] [minecraft/IntegratedServer]: Changing view distance to 5, from 10
+[22:42:16] [Server thread/INFO] [minecraft/IntegratedServer]: Changing simulation distance to 5, from 0
+[22:42:17] [Render thread/WARN] [minecraft/ClientPacketListener]: Ignoring chat session from Dev due to missing Services public key
+[22:42:17] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 2 advancements
+[22:42:17] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[22:42:17] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[22:42:18] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 2 reached during a single frame. New capacity will be 4.
+[22:42:18] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 4 reached during a single frame. New capacity will be 8.
+[22:42:18] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
 Brightness started at 0.5
-[22:39:14] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
-[22:39:14] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
-[22:39:17] [Render thread/INFO] [minecraft/IntegratedServer]: Started serving on 25599
+[22:42:18] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[22:42:19] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Chunk Sections UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[22:42:21] [Render thread/INFO] [minecraft/IntegratedServer]: Started serving on 25599
 [SMOKE] in world, lan: true
-[22:39:18] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to -5.500000, 56.000000, 9.500000
-[22:39:18] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 390 block(s)
-[22:39:18] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 9 block(s)
-[22:39:18] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 9 block(s)
-[22:39:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to -5.500000, 56.000000, 9.500000]
-[22:39:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 390 block(s)]
-[22:39:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 9 block(s)]
-[22:39:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 9 block(s)]
+[22:42:22] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to -6.500000, 56.000000, -1.500000
+[22:42:22] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 390 block(s)
+[22:42:22] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 9 block(s)
+[22:42:22] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 9 block(s)
+[22:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to -6.500000, 56.000000, -1.500000]
+[22:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 390 block(s)]
+[22:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 9 block(s)]
+[22:42:22] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 9 block(s)]
 [SMOKE] xray on
 [SMOKE] xray opacity
-[22:39:34] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 390 block(s)
-[22:39:34] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 390 block(s)]
-[22:39:36] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to -5.500000, 56.000000, 9.500000
-[22:39:36] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at -4, 56, 9
-[22:39:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to -5.500000, 56.000000, 9.500000]
-[22:39:36] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Changed the block at -4, 56, 9]
-[22:39:37] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 12 advancements
-[SMOKE] AntiWaterPush false: pushed 3.4457922387899504 blocks, in water: true
-[22:39:40] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 113 block(s)
-[22:39:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 113 block(s)]
-[22:39:41] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to -5.500000, 56.000000, 9.500000
-[22:39:41] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at -4, 56, 9
-[22:39:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to -5.500000, 56.000000, 9.500000]
-[22:39:41] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Changed the block at -4, 56, 9]
+[22:42:38] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 390 block(s)
+[22:42:38] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 390 block(s)]
+[22:42:40] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to -6.500000, 56.000000, -1.500000
+[22:42:40] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at -5, 56, -2
+[22:42:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to -6.500000, 56.000000, -1.500000]
+[22:42:40] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Changed the block at -5, 56, -2]
+[22:42:41] [Render thread/INFO] [minecraft/AdvancementTree]: Loaded 12 advancements
+[SMOKE] AntiWaterPush false: pushed 3.445792238789947 blocks, in water: true
+[22:42:44] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 113 block(s)
+[22:42:44] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 113 block(s)]
+[22:42:45] [Server thread/INFO] [minecraft/MinecraftServer]: Teleported Dev to -6.500000, 56.000000, -1.500000
+[22:42:45] [Server thread/INFO] [minecraft/MinecraftServer]: Changed the block at -5, 56, -2
+[22:42:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Teleported Dev to -6.500000, 56.000000, -1.500000]
+[22:42:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Changed the block at -5, 56, -2]
 [SMOKE] AntiWaterPush true: pushed 0.0 blocks, in water: true
-[22:39:45] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 113 block(s)
-[22:39:45] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 113 block(s)]
+[22:42:49] [Server thread/INFO] [minecraft/MinecraftServer]: Successfully filled 113 block(s)
+[22:42:49] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Successfully filled 113 block(s)]
 [SMOKE] clickgui
 [SMOKE] navigator
 [SMOKE] options
-[22:39:56] [Render thread/ERROR] [mojang/Window]: ########## GL ERROR ##########
-[22:39:56] [Render thread/ERROR] [mojang/Window]: @ Render
-[22:39:56] [Render thread/ERROR] [mojang/Window]: 65547: X11: Standard cursor shape unavailable
+[22:43:00] [Render thread/ERROR] [mojang/Window]: ########## GL ERROR ##########
+[22:43:00] [Render thread/ERROR] [mojang/Window]: @ Render
+[22:43:00] [Render thread/ERROR] [mojang/Window]: 65547: X11: Standard cursor shape unavailable
 [SMOKE] pause
 [SMOKE] inventory
 [SMOKE] invwalk key works: true
@@ -283,415 +284,186 @@ Brightness started at 0.5
 [SMOKE] hack AnchorAura
 [SMOKE] hack AntiAFK
 [SMOKE] hack AntiBlind
-java.lang.NullPointerException: Cannot invoke "net.wurstclient.hacks.AntiAfkHack$RandomPathFinder.isDone()" because "this.pathFinder" is null
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.AntiAfkHack.onUpdate(AntiAfkHack.java:146)
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.events.UpdateListener$UpdateEvent.fire(UpdateListener.java:27)
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65)
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880)
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299)
+[SMOKE] hack AntiCactus
+[SMOKE] hack AntiEntityPush
+[SMOKE] hack AntiHunger
+[SMOKE] hack AntiKnockback
+[SMOKE] hack AntiSpam
+[SMOKE] hack AntiWaterPush
+[SMOKE] hack AntiWobble
+[SMOKE] hack ArrowDMG
+[SMOKE] hack AttributeSwap
+[SMOKE] hack AutoArmor
+[SMOKE] hack AutoBuild
+[SMOKE] hack AutoComplete
+[22:43:12] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Wurst] [ERROR] API key not found. Please set the WURST_OPENAI_KEY environment variable and reboot.
+[SMOKE] hack AutoDrop
+[SMOKE] hack AutoEat
+[SMOKE] hack AutoFarm
+[SMOKE] hack AutoFish
+[SMOKE] hack AutoLibrarian
+[22:43:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Wurst] [ERROR] Couldn't find a nearby librarian.
+[22:43:14] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Wurst] Make sure both the librarian and the lectern are reachable from where you are standing.
+[SMOKE] hack AutoMine
+[SMOKE] hack AutoPotion
+[SMOKE] hack AutoRespawn
+[SMOKE] hack AutoSign
+[SMOKE] hack AutoSoup
+[SMOKE] hack AutoSprint
+[SMOKE] hack AutoSteal
+[SMOKE] hack AutoSwim
+[SMOKE] hack AutoSwitch
+[SMOKE] hack AutoSword
+[SMOKE] hack AutoTool
+[SMOKE] hack AutoTotem
+[SMOKE] hack AutoWalk
+[SMOKE] hack BarrierESP
+[SMOKE] hack BaseFinder
+[SMOKE] hack Blink
+[SMOKE] hack BoatFly
+[SMOKE] hack BonemealAura
+[SMOKE] hack BowAimbot
+[SMOKE] hack BuildRandom
+[SMOKE] hack BunnyHop
+[SMOKE] hack CameraDistance
+[SMOKE] hack CameraNoClip
+[SMOKE] hack CaveFinder
+[SMOKE] hack ChestESP
+[SMOKE] hack ClickAura
+[SMOKE] hack CreativeFlight
+[SMOKE] hack Criticals
+[SMOKE] hack CrystalAura
+[SMOKE] hack Derp
+[SMOKE] hack Dolphin
+[SMOKE] hack Excavator
+[22:43:29] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 8 reached during a single frame. New capacity will be 16.
+[SMOKE] hack ExtraElytra
+[SMOKE] hack FancyChat
+[SMOKE] hack FastBreak
+[SMOKE] hack FastLadder
+[SMOKE] hack FastPlace
+[SMOKE] hack FeedAura
+[SMOKE] hack FightBot
+[SMOKE] hack Fish
+[SMOKE] hack Flight
+[SMOKE] hack Follow
+[22:43:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Wurst] [ERROR] Could not find a valid entity.
+[SMOKE] hack Freecam
+[SMOKE] hack Fullbright
+[SMOKE] hack Glide
+[SMOKE] hack HandNoClip
+[SMOKE] hack HeadRoll
+[SMOKE] hack HealthTags
+[SMOKE] hack HighJump
+[SMOKE] hack InfiniChat
+[SMOKE] hack InstaBuild
+[SMOKE] hack InstantBunker
+[22:43:37] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Wurst] [ERROR] You must have blocks in the main hand.
+[SMOKE] hack InvWalk
+[SMOKE] hack ItemESP
+[SMOKE] hack Jesus
+[SMOKE] hack Jetpack
+[SMOKE] hack Killaura
+[SMOKE] hack KillauraLegit
+[SMOKE] hack Liquids
+[SMOKE] hack LSD
+[SMOKE] hack MaceDMG
+[SMOKE] hack MileyCyrus
+[SMOKE] hack MobESP
+[SMOKE] hack MobSpawnESP
+[22:43:44] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 16 reached during a single frame. New capacity will be 32.
+[22:43:44] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 32 reached during a single frame. New capacity will be 64.
+[22:43:44] [Render thread/INFO] [minecraft/DynamicUniformStorage]: Resizing Dynamic Transforms UBO, capacity limit of 64 reached during a single frame. New capacity will be 128.
+[SMOKE] hack MultiAura
+[SMOKE] hack NameProtect
+[SMOKE] hack NameTags
+[SMOKE] hack NewChunks
+[SMOKE] hack NoBackground
+[SMOKE] hack NoClip
+[SMOKE] hack NoFall
+[SMOKE] hack NoFireOverlay
+[SMOKE] hack NoFog
+[SMOKE] hack NoHurtcam
+[SMOKE] hack NoLevitation
+[SMOKE] hack NoOverlay
+[SMOKE] hack NoPumpkin
+[SMOKE] hack NoShieldOverlay
+[SMOKE] hack NoSlowdown
+[SMOKE] hack NoVignette
+[SMOKE] hack NoWeather
+[SMOKE] hack NoWeb
+[SMOKE] hack Nuker
+[SMOKE] hack NukerLegit
+[SMOKE] hack OpenWaterESP
+[SMOKE] hack Overlay
+[SMOKE] hack Parkour
+[SMOKE] hack PlayerESP
+[SMOKE] hack PortalESP
+[SMOKE] hack PortalGUI
+[SMOKE] hack ProphuntESP
+[SMOKE] hack Protect
+[SMOKE] enable FAILED Protect
+java.lang.NullPointerException: Cannot invoke "net.minecraft.world.entity.Entity.position()" because "entity" is null
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.ProtectHack$EntityPathFinder.<init>(ProtectHack.java:314)
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.ProtectHack.onEnable(ProtectHack.java:147)
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hack.Hack.setEnabled(Hack.java:100)
+	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.SmokeTest.nextHack(SmokeTest.java:238)
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:157)
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24)
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:131)
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.util.thread.BlockableEventLoop.runAllTasks(BlockableEventLoop.java:116)
+	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1284)
 	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918)
 	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229)
 	at net.neoforged.fml.startup.Client.main(Client.java:19)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at net.neoforged.devlaunch.Main.main(Main.java:57)
-[22:40:03] [Render thread/ERROR] [minecraft/Minecraft]: Reported exception thrown!
-net.minecraft.ReportedException: Firing Wurst event
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:579) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
-	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-Caused by: java.lang.NullPointerException: Cannot invoke "net.wurstclient.hacks.AntiAfkHack$RandomPathFinder.isDone()" because "this.pathFinder" is null
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.AntiAfkHack.onUpdate(AntiAfkHack.java:146) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.events.UpdateListener$UpdateEvent.fire(UpdateListener.java:27) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
-	... 11 more
-[22:40:03] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[22:40:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[22:40:03] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (New World): All chunks are saved
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[22:40:04] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[22:40:04] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID 5720280b-359e-4470-a7c8-8bc17732d2cc
----- Minecraft Crash Report ----
-// There are four lights!
+[SMOKE] hack Radar
+[SMOKE] hack RainbowUI
+[SMOKE] hack Reach
+[SMOKE] hack RemoteView
+[22:43:57] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Wurst] [ERROR] Could not find a valid entity.
+[SMOKE] hack Restock
+[SMOKE] hack SafeWalk
+[SMOKE] hack ScaffoldWalk
+[SMOKE] hack Search
+[SMOKE] hack SkinDerp
+[SMOKE] hack Sneak
+[SMOKE] hack SnowShoe
+[SMOKE] hack SpeedHack
+[SMOKE] hack SpeedNuker
+[SMOKE] hack Spider
+[SMOKE] hack Step
+[SMOKE] hack TemplateTool
+[SMOKE] hack Throw
+[SMOKE] hack Tillaura
+[SMOKE] hack Timer
+[SMOKE] hack Tired
+[SMOKE] hack TP-Aura
+[SMOKE] hack Trajectories
+[SMOKE] hack TreeBot
+[SMOKE] hack TriggerBot
+[SMOKE] hack TrueSight
+[SMOKE] hack Tunneller
+[SMOKE] hack VeinMiner
+[SMOKE] ALL DONE
+[22:44:08] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[22:44:08] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Disconnected
+[22:44:08] [Server thread/INFO] [minecraft/MinecraftServer]: Dev left the game
+[22:44:08] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[22:44:08] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[22:44:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[22:44:08] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (New World): All chunks are saved
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[22:44:09] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
 
-Time: 2026-12-27 22:40:04
-Description: Firing Wurst event
-
-java.lang.NullPointerException: Cannot invoke "net.wurstclient.hacks.AntiAfkHack$RandomPathFinder.isDone()" because "this.pathFinder" is null
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.AntiAfkHack.onUpdate(AntiAfkHack.java:146) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.events.UpdateListener$UpdateEvent.fire(UpdateListener.java:27) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
-	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-
-
-A detailed walkthrough of the error, its code path and all known details is as follows:
----------------------------------------------------------------------------------------
-
--- Head --
-Thread: Render thread
-Stacktrace:
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.hacks.AntiAfkHack.onUpdate(AntiAfkHack.java:146) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.events.UpdateListener$UpdateEvent.fire(UpdateListener.java:27) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
--- Affected event --
-Details:
-	Event class: net.wurstclient.events.UpdateListener$UpdateEvent
-Stacktrace:
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fireImpl(EventManager.java:65) ~[main/:?] {}
-	at TRANSFORMER/wurst@7.58-MC1.21.11/net.wurstclient.event.EventManager.fire(EventManager.java:42) ~[main/:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.handler$zbc000$wurst$onTick(LocalPlayer.java:1405) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.player.LocalPlayer.tick(LocalPlayer.java:233) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:autosprint.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:freecam.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:liquids.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noclip.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:noslowdown.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:portalgui.LocalPlayerMixin from mod wurst,APP:wurst.mixins.json:remoteview.LocalPlayerMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickNonPassenger(ClientLevel.java:377) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
-	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-
-
--- Entity being ticked --
-Details:
-	Entity Type: minecraft:player (net.minecraft.client.player.LocalPlayer)
-	Entity ID: 1
-	Entity Name: Dev
-	Entity's Exact location: -5.53, 56.00, 9.50
-	Entity's Block location: World: (-6,56,9), Section: (at 10,8,9 in -1,3,0; chunk contains blocks -16,-64,0 to -1,319,15), Region: (-1,0; contains chunks -32,0 to -1,31, blocks -512,-64,0 to -1,319,511)
-	Entity's Momentum: 0.00, -0.08, 0.00
-	Entity's Passengers: []
-	Entity's Vehicle: null
-Stacktrace:
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.Level.guardEntityTick(Level.java:570) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:noweather.LevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.lambda$tickEntities$7(ClientLevel.java:357) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:52) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.multiplayer.ClientLevel.tickEntities(ClientLevel.java:355) ~[neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:mixin[APP:wurst.mixins.json:barrieresp.ClientLevelMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.tick(Minecraft.java:1880) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.runTick(Minecraft.java:1299) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:918) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
-	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-
-
--- Uptime --
-Details:
-	JVM uptime: 85.829s
-	Wall uptime: 72.599s
-	High-res time: 84.901s
-	Client ticks: 1328 ticks / 66.400s
-Stacktrace:
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.fillReport(Minecraft.java:2409) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.emergencySaveAndCrash(Minecraft.java:982) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.Minecraft.run(Minecraft.java:938) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {neoforge:access_transformer,neoforge:access_transformer,neoforge:mixin[APP:wurst.mixins.json:MinecraftMixin from mod wurst]}
-	at TRANSFORMER/minecraft@1.21.11/net.minecraft.client.main.Main.main(Main.java:229) [neoforge-21.11.48-client-extra-aka-minecraft-resources.jar:?] {}
-	at net.neoforged.fml.startup.Client.main(Client.java:19) [loader-10.0.36.jar:10.0] {}
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
-	at net.neoforged.devlaunch.Main.main(Main.java:57) [DevLaunch-1.0.2.jar:?] {}
-
-
--- Affected level --
-Details:
-	All players: 1 total; LocalPlayer{name=Dev, id=1, pos=(-5.534654100993711, 56.0, 9.5), mode=CREATIVE, permission=permission level: OWNERS}
-	Chunk stats: 289, 157
-	Level dimension: minecraft:overworld
-	Level spawn location: World: (0,56,0), Section: (at 0,8,0 in 0,3,0; chunk contains blocks 0,-64,0 to 15,319,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
-	Level time: 1020 game time, 0 day time
-	Server brand: neoforge
-	Server type: Integrated singleplayer server
-	Tracked entity count: 1
-
--- Last reload --
-Details:
-	Reload number: 1
-	Reload reason: initial
-	Finished: Yes
-	Packs: vanilla, mod_resources, mod/wurst, mod/neoforge
-
--- System Details --
-Details:
-	Minecraft Version: 1.21.11
-	Minecraft Version ID: 1.21.11
-	Operating System: Linux (amd64) version 7.0.0-1024-azure
-	Java Version: 21.0.13.1, Eclipse Adoptium
-	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
-	Memory: 535408432 bytes (510 MiB) / 880803840 bytes (840 MiB) up to 4190109696 bytes (3996 MiB)
-	CPUs: 4
-	Processor Vendor: AuthenticAMD
-	Processor Name: AMD EPYC 9V45 96-Core Processor
-	Identifier: AuthenticAMD Family 26 Model 2 Stepping 1
-	Microarchitecture: unknown
-	Frequency (GHz): -0.00
-	Number of physical packages: 1
-	Number of physical CPUs: 2
-	Number of logical CPUs: 4
-	Graphics card #0 name: hyperv_drmdrmfb
-	Graphics card #0 vendor: unknown
-	Graphics card #0 VRAM (MiB): 0.00
-	Graphics card #0 deviceId: unknown
-	Graphics card #0 versionInfo: unknown
-	Virtual memory max (MiB): 11063.50
-	Virtual memory used (MiB): 3641.50
-	Swap memory total (MiB): 3072.00
-	Swap memory used (MiB): 0.00
-	Space in storage for jna.tmpdir (MiB): <path not set>
-	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
-	Space in storage for io.netty.native.workdir (MiB): <path not set>
-	Space in storage for java.io.tmpdir (MiB): available: 86494.73, total: 147813.48
-	Space in storage for workdir (MiB): available: 86494.73, total: 147813.48
-	JVM Flags: 0 total; 
-	Debug Flags: 0 total; 
-	Launched Version: 21.11.48
-	Backend library: LWJGL version 3.3.3+5
-	Backend API: llvmpipe (LLVM 22.1.2, 256 bits) GL version 4.6 (Core Profile) Mesa 26.2.4-1ubuntu1~26.04.1, Mesa
-	Window size: 854x480
-	GFLW Platform: x11
-	Render Extensions: GL_ARB_buffer_storage, GL_KHR_debug, GL_ARB_vertex_attrib_binding, GL_ARB_direct_state_access, GL_EXT_texture_filter_anisotropic
-	GL debug messages: 
-	Is Modded: Definitely; Client brand changed to 'neoforge'; Server brand changed to 'neoforge'
-	Universe: 400921fb54442d18
-	Type: Integrated Server (map_client.txt)
-	Transparency: regular
-	Render Distance: 5/5 chunks
-	Resource Packs: vanilla, mod_resources, mod/wurst, mod/neoforge (incompatible)
-	Current Language: en_us
-	Locale: en
-	System encoding: UTF-8
-	File encoding: UTF-8
-	CPU: 4x AMD EPYC 9V45 96-Core Processor
-	Server Running: true
-	Player Count: 1 / 8; [ServerPlayer['Dev'/1, l='ServerLevel[New World]', x=-5.53, y=56.00, z=9.50]]
-	Active Data Packs: vanilla, mod_data, mod/wurst, mod/neoforge
-	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla, mod/neoforge, mod/wurst, mod_data
-	Enabled Feature Flags: minecraft:vanilla
-	World Generation: Stable
-	World Seed: 2173451954875644803
-	Suppressed Exceptions: ~~NONE~~
-	Class Processors: 
-		00.00%: neoforge:neoforge_dev_dist_cleaner
-		00.00%: neoforge:computing_frames (marker)
-		00.00%: neoforge:runtime_enum_extender
-		04.50%: neoforge:access_transformer
-		00.66%: neoforge:mixin
-		00.00%: neoforge:simple_processors_default (marker)
-		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.biome.biome
-		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.block.flowerpotblock
-		00.01%: neoforge.coremods:field_to_getter.net.minecraft.world.level.levelgen.structure.structure
-		00.26%: neoforge.coremods:method_redirector
-	Mod List: 
-		neoforge-21.11.48-client-extra-aka-minecraft-resou|Minecraft                     |minecraft                     |1.21.11             |Manifest: NOSIGNATURE
-		neoforge-21.11.48.jar                             |NeoForge                      |neoforge                      |21.11.48            |Manifest: NOSIGNATURE
-		main                                              |Wurst Client (unofficial NeoFo|wurst                         |7.58-MC1.21.11      |Manifest: NOSIGNATURE
-	Crash Report UUID: 5720280b-359e-4470-a7c8-8bc17732d2cc
-	FML: 10.0.36
-	NeoForge: 21.11.48
-[22:40:04] [Render thread/FATAL] [ne.ne.ne.co.NeoForgeMod/]: Preparing crash report with UUID b47ee11c-1416-4592-9e03-28d73423ec10
-#@!@# Game crashed! Crash report saved to: #@!@# /home/runner/work/PvPSERVER/PvPSERVER/run/./crash-reports/crash-2026-12-27_22.40.04-client.txt
-
-> Task :runClient FAILED
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':runClient'.
-> Process 'command '/usr/lib/jvm/temurin-21-jdk-amd64/bin/java'' finished with non-zero exit value 255
-
-* Try:
-> Run with --info or --debug option to get more log output.
-> Run with --scan to generate a Build Scan (powered by Develocity).
-> Get more help at https://help.gradle.org.
-
-* Exception is:
-org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':runClient'.
-	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
-	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
-	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
-	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
-	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
-	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
-	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
-	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
-	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
-	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
-	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
-	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
-	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
-	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
-	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
-	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
-	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
-	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
-	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
-	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
-	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
-	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
-Caused by: org.gradle.process.ProcessExecutionException: Process 'command '/usr/lib/jvm/temurin-21-jdk-amd64/bin/java'' finished with non-zero exit value 255
-	at org.gradle.process.internal.DefaultExecHandle$ExecResultImpl.assertNormalExitValue(DefaultExecHandle.java:450)
-	at org.gradle.process.internal.DefaultJavaExecAction.execute(DefaultJavaExecAction.java:58)
-	at org.gradle.api.tasks.JavaExec.exec(JavaExec.java:166)
-	at net.neoforged.moddevgradle.internal.RunGameTask.exec(RunGameTask.java:51)
-	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
-	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
-	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
-	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
-	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:252)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
-	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:237)
-	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:220)
-	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:203)
-	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:170)
-	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
-	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
-	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
-	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
-	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
-	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
-	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
-	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
-	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
-	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
-	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
-	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
-	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
-	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
-	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
-	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
-	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
-	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
-	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:39)
-	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:28)
-	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
-	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
-	at org.gradle.internal.Either$Right.fold(Either.java:176)
-	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
-	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
-	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
-	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
-	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
-	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
-	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
-	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
-	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
-	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
-	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
-	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
-	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
-	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
-	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
-	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:64)
-	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:35)
-	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:62)
-	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:40)
-	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:76)
-	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:45)
-	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:136)
-	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
-	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:38)
-	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
-	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
-	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
-	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
-	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
-	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
-	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:297)
-	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
-	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
-	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
-	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
-	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
-	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
-	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
-	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
-	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
-	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
-	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
-	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:64)
-	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
-	... 30 more
-
-
-BUILD FAILED in 1m 30s
+BUILD SUCCESSFUL in 2m 21s
 6 actionable tasks: 4 executed, 2 up-to-date
 Configuration cache entry stored.
-exit 1
+exit 0
