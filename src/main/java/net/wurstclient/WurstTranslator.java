@@ -220,7 +220,7 @@ public class WurstTranslator implements ResourceManagerReloadListener
 	 * Ensures that the given resource is from Wurst's built-in resource pack,
 	 * or at least from another client-side mod pretending to be Wurst, as it
 	 * should be impossible for server-provided resource packs to obtain a
-	 * KnownPack of <code>vanilla:wurst</code>.
+	 * KnownPack of <code>neoforge:mod/wurst</code>.
 	 *
 	 * <p>
 	 * ASSUME THEY CAN BYPASS THIS. CATCH EXCEPTIONS ANYWAY.
@@ -232,7 +232,7 @@ public class WurstTranslator implements ResourceManagerReloadListener
 		if(knownPack == null)
 			return false;
 		
-		return "vanilla".equals(knownPack.namespace())
-			&& "wurst".equals(knownPack.id());
+		return "neoforge".equals(knownPack.namespace())
+			&& "mod/wurst".equals(knownPack.id());
 	}
 }

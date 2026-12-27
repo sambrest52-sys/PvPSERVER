@@ -60,6 +60,8 @@ public final class SmokeTest implements UpdateListener
 		if(titleTicks == 100)
 		{
 			log("title screen ok");
+			log("translation: " + WurstClient.INSTANCE
+				.translate("description.wurst.hack.antiwaterpush"));
 			try
 			{
 				MixinEnvironment.getCurrentEnvironment().audit();
