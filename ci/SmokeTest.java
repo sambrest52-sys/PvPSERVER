@@ -196,9 +196,16 @@ public final class SmokeTest implements UpdateListener
 			default -> {}
 		}
 		
-		if(ticks <= 940 || ticks % 6 != 0)
+		if(ticks <= 940 || ticks % 8 != 0)
 			return;
 		
+		// Not toggling from inside the event, since that isn't how users do it
+		new Thread(() -> mc.execute(this::nextHack)).start();
+	}
+	
+	private void nextHack()
+	{
+		Minecraft mc = Minecraft.getInstance();
 		if(current != null)
 			try
 			{
