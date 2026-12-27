@@ -646,7 +646,7 @@ public final class AltManagerScreen extends Screen
 		
 		// This method sets selected to null without calling setSelected().
 		@Override
-		protected void clearEntries()
+		public void clearEntries()
 		{
 			super.clearEntries();
 			updateAltButtons();
