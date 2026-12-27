@@ -1,0 +1,64 @@
+plugins {
+	id "java-library"
+	id "net.neoforged.moddev" version "2.0.152"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+java {
+	toolchain.languageVersion = JavaLanguageVersion.of(21)
+	withSourcesJar()
+}
+
+neoForge {
+	version = project.neo_version
+	
+	// Access transformers are loaded from
+	// src/main/resources/META-INF/accesstransformer.cfg automatically.
+	// This makes the build fail if one of them doesn't match anything.
+	validateAccessTransformers = true
+	
+	runs {
+		client {
+			client()
+			gameDirectory = project.file("run")
+		}
+	}
+	
+	mods {
+		wurst {
+			sourceSet(sourceSets.main)
+		}
+	}
+}
+
+processResources {
+	def props = [
+		version: project.version,
+		minecraft_version: project.minecraft_version,
+		neo_version: project.neo_version
+	]
+	inputs.properties(props)
+	
+	filesMatching("META-INF/neoforge.mods.toml") {
+		expand(props)
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = "UTF-8"
+	options.compilerArgs += ["-Xmaxerrs", "1000"]
+}
+
+jar {
+	from("LICENSE.txt") {
+		rename { "LICENSE-Wurst-Client.txt" }
+	}
+	
+	exclude("intentionally_untranslated.json")
+}

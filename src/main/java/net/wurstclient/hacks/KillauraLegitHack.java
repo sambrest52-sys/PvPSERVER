@@ -1,0 +1,281 @@
+/*
+ * Copyright (c) 2014-2026 Wurst-Imperium and contributors.
+ *
+ * This source code is subject to the terms of the GNU General Public
+ * License, version 3. If a copy of the GPL was not distributed with this
+ * file, You can obtain one at: https://www.gnu.org/licenses/gpl-3.0.txt
+ */
+package net.wurstclient.hacks;
+
+import java.util.stream.Stream;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+
+import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
+import net.wurstclient.Category;
+import net.wurstclient.events.HandleInputListener;
+import net.wurstclient.events.MouseUpdateListener;
+import net.wurstclient.events.PreMotionListener;
+import net.wurstclient.events.RenderListener;
+import net.wurstclient.events.UpdateListener;
+import net.wurstclient.hack.Hack;
+import net.wurstclient.settings.AimAtSetting;
+import net.wurstclient.settings.AimAtSetting.AimAt;
+import net.wurstclient.settings.AttackPrioritySetting;
+import net.wurstclient.settings.AttackPrioritySetting.AttackPriority;
+import net.wurstclient.settings.AttackRangeModeSetting;
+import net.wurstclient.settings.AttackSpeedRandomizationSetting;
+import net.wurstclient.settings.AttackSpeedSliderSetting;
+import net.wurstclient.settings.CheckboxSetting;
+import net.wurstclient.settings.FovSliderSetting;
+import net.wurstclient.settings.SliderSetting;
+import net.wurstclient.settings.SliderSetting.ValueDisplay;
+import net.wurstclient.settings.SwingHandSetting;
+import net.wurstclient.settings.SwingHandSetting.SwingHand;
+import net.wurstclient.settings.WaitForRotPacketSetting;
+import net.wurstclient.settings.filterlists.EntityFilterList;
+import net.wurstclient.settings.filters.*;
+import net.wurstclient.util.BlockUtils;
+import net.wurstclient.util.EntityUtils;
+import net.wurstclient.util.MouseAimController;
+import net.wurstclient.util.RenderUtils;
+import net.wurstclient.util.RotationUtils;
+import net.wurstclient.util.text.WText;
+
+public final class KillauraLegitHack extends Hack implements UpdateListener,
+	PreMotionListener, HandleInputListener, MouseUpdateListener, RenderListener
+{
+	private final SliderSetting range =
+		new SliderSetting("Range", 4.25, 1, 4.25, 0.05, ValueDisplay.DECIMAL);
+	
+	private final AttackRangeModeSetting rangeMode =
+		new AttackRangeModeSetting();
+	
+	private final AttackSpeedSliderSetting speed =
+		new AttackSpeedSliderSetting();
+	
+	private final AttackSpeedRandomizationSetting speedRandMS =
+		new AttackSpeedRandomizationSetting();
+	
+	private final SliderSetting rotationSpeed =
+		new SliderSetting("Rotation Speed", 600, 10, 3600, 10,
+			ValueDisplay.DEGREES.withSuffix("/s"));
+	
+	private final AttackPrioritySetting priority =
+		AttackPrioritySetting.withoutAngleDistOption(
+			AttackPrioritySetting.genericDescription(), AttackPriority.ANGLE);
+	
+	private final FovSliderSetting fov = FovSliderSetting.genericCombat(360);
+	
+	private final AimAtSetting aimAt =
+		new AimAtSetting(AimAtSetting.genericDescription(this), AimAt.CENTER);
+	
+	private final SliderSetting ignoreMouseInput =
+		new SliderSetting("Ignore mouse input",
+			WText.translated(
+				"description.wurst.setting.generic.ignore_mouse_input",
+				getName()),
+			0, 0, 1, 0.01, ValueDisplay.PERCENTAGE);
+	
+	private final SwingHandSetting swingHand =
+		SwingHandSetting.withoutOffOption(
+			SwingHandSetting.genericCombatDescription(this), SwingHand.CLIENT);
+	
+	private final WaitForRotPacketSetting waitForRotPacket =
+		new WaitForRotPacketSetting();
+	
+	private final CheckboxSetting damageIndicator = new CheckboxSetting(
+		"Damage indicator",
+		"Renders a colored box within the target, inversely proportional to its remaining health.",
+		true);
+	
+	// same filters as in Killaura, but with stricter defaults
+	private final EntityFilterList entityFilters =
+		new EntityFilterList(FilterPlayersSetting.genericCombat(false),
+			FilterCreativeSetting.genericCombat(true),
+			FilterSleepingSetting.genericCombat(true),
+			FilterFlyingSetting.genericCombat(0.5),
+			FilterHostileSetting.genericCombat(false),
+			FilterNeutralSetting
+				.genericCombat(AttackDetectingEntityFilter.Mode.OFF),
+			FilterPassiveSetting.genericCombat(false),
+			FilterPassiveWaterSetting.genericCombat(false),
+			FilterBabiesSetting.genericCombat(false),
+			FilterBatsSetting.genericCombat(false),
+			FilterSlimesSetting.genericCombat(false),
+			FilterPetsSetting.genericCombat(false),
+			FilterVillagersSetting.genericCombat(false),
+			FilterZombieVillagersSetting.genericCombat(false),
+			FilterGolemsSetting.genericCombat(false),
+			FilterPiglinsSetting
+				.genericCombat(AttackDetectingEntityFilter.Mode.OFF),
+			FilterZombiePiglinsSetting
+				.genericCombat(AttackDetectingEntityFilter.Mode.OFF),
+			FilterEndermenSetting
+				.genericCombat(AttackDetectingEntityFilter.Mode.OFF),
+			FilterShulkersSetting.genericCombat(false),
+			FilterAllaysSetting.genericCombat(false),
+			FilterInvisibleSetting.genericCombat(true),
+			FilterNamedSetting.genericCombat(false),
+			FilterProjectilesSetting.genericCombat(false),
+			FilterArmorStandsSetting.genericCombat(false),
+			FilterCrystalsSetting.genericCombat(false),
+			FilterInteractionsSetting.genericCombat(true));
+	
+	private final MouseAimController mouseAim = new MouseAimController();
+	private Entity target;
+	
+	public KillauraLegitHack()
+	{
+		super("KillauraLegit");
+		setCategory(Category.COMBAT);
+		
+		addSetting(range);
+		addSetting(rangeMode);
+		addSetting(speed);
+		addSetting(speedRandMS);
+		addSetting(rotationSpeed);
+		addSetting(priority);
+		addSetting(fov);
+		addSetting(aimAt);
+		addSetting(ignoreMouseInput);
+		addSetting(swingHand);
+		addSetting(waitForRotPacket);
+		addSetting(damageIndicator);
+		
+		entityFilters.forEach(this::addSetting);
+	}
+	
+	@Override
+	protected void onEnable()
+	{
+		// disable incompatible hacks
+		WURST.getHax().aimAssistHack.setEnabled(false);
+		WURST.getHax().autoFishHack.setEnabled(false);
+		WURST.getHax().clickAuraHack.setEnabled(false);
+		WURST.getHax().crystalAuraHack.setEnabled(false);
+		WURST.getHax().fightBotHack.setEnabled(false);
+		WURST.getHax().killauraHack.setEnabled(false);
+		WURST.getHax().multiAuraHack.setEnabled(false);
+		WURST.getHax().protectHack.setEnabled(false);
+		WURST.getHax().triggerBotHack.setEnabled(false);
+		WURST.getHax().tpAuraHack.setEnabled(false);
+		
+		speed.resetTimer(speedRandMS.getValue());
+		EVENTS.add(UpdateListener.class, this);
+		EVENTS.add(PreMotionListener.class, this);
+		EVENTS.add(HandleInputListener.class, this);
+		EVENTS.add(MouseUpdateListener.class, this);
+		EVENTS.add(RenderListener.class, this);
+	}
+	
+	@Override
+	protected void onDisable()
+	{
+		EVENTS.remove(UpdateListener.class, this);
+		EVENTS.remove(PreMotionListener.class, this);
+		EVENTS.remove(HandleInputListener.class, this);
+		EVENTS.remove(MouseUpdateListener.class, this);
+		EVENTS.remove(RenderListener.class, this);
+		target = null;
+		mouseAim.reset();
+	}
+	
+	@Override
+	public void onUpdate()
+	{
+		target = null;
+		
+		// don't attack when a container/inventory screen is open
+		if(MC.screen instanceof AbstractContainerScreen)
+			return;
+		
+		double rangeSq = range.getValueSq();
+		Stream<Entity> stream = EntityUtils.getMeleeAttackableEntities()
+			.filter(e -> EntityUtils.distanceToHitboxSq(e) <= rangeSq)
+			.filter(fov.asEntityPredicate(aimAt::getAimPoint))
+			.filter(e -> BlockUtils.hasLineOfSight(aimAt.getAimPoint(e)));
+		
+		stream = entityFilters.applyTo(stream);
+		
+		target =
+			stream.min(priority.getComparator(aimAt::getAimPoint)).orElse(null);
+		if(target == null)
+			return;
+		
+		if(!MC.player.isUsingItem())
+			WURST.getHax().autoSwordHack.setSlot(target);
+	}
+	
+	@Override
+	public void onPreMotion()
+	{
+		if(target == null)
+		{
+			mouseAim.reset();
+			return;
+		}
+		
+		mouseAim.tick(aimAt.getAimPoint(target), rotationSpeed.getValueI());
+	}
+	
+	@Override
+	public void onHandleInput()
+	{
+		speed.updateTimer();
+		if(!speed.isTimeToAttack())
+			return;
+		
+		if(target == null || MC.player.isUsingItem())
+			return;
+		
+		Vec3 hitPoint = RotationUtils.raycastBox(waitForRotPacket.getRotation(),
+			target.getBoundingBox());
+		if(hitPoint == null)
+			return;
+		
+		if(rangeMode.getDistanceSq(target, hitPoint) > range.getValueSq())
+			return;
+		
+		// attack entity
+		MC.gameMode.attack(MC.player, target);
+		swingHand.swing(InteractionHand.MAIN_HAND);
+		speed.resetTimer(speedRandMS.getValue());
+	}
+	
+	@Override
+	public void onMouseUpdate(MouseUpdateEvent event)
+	{
+		if(target != null)
+			mouseAim.applyTo(event, ignoreMouseInput.getValue());
+	}
+	
+	@Override
+	public void onRender(PoseStack matrixStack, float partialTicks)
+	{
+		if(target == null || !damageIndicator.isChecked())
+			return;
+		
+		float p = 1;
+		if(target instanceof LivingEntity le)
+			p = (le.getMaxHealth() - le.getHealth()) / le.getMaxHealth();
+		float red = p * 2F;
+		float green = 2 - red;
+		float[] rgb = {red, green, 0};
+		int quadColor = RenderUtils.toIntColor(rgb, 0.25F);
+		int lineColor = RenderUtils.toIntColor(rgb, 0.5F);
+		
+		AABB box = EntityUtils.getLerpedBox(target, partialTicks);
+		if(p < 1)
+			box = box.deflate((1 - p) * 0.5 * box.getXsize(),
+				(1 - p) * 0.5 * box.getYsize(), (1 - p) * 0.5 * box.getZsize());
+		
+		RenderUtils.drawSolidBox(matrixStack, box, quadColor, false);
+		RenderUtils.drawOutlinedBox(matrixStack, box, lineColor, false);
+	}
+}

@@ -1,0 +1,34 @@
+license="GPL-3.0-or-later"
+
+[[mods]]
+modId="wurst"
+version="${version}"
+displayName="Wurst Client (unofficial NeoForge port)"
+displayURL="https://www.wurstclient.net/"
+logoFile="assets/wurst/icon.png"
+authors="Alexander01998 (original Fabric mod)"
+description='''
+Wurst Wurst Wurst!
+
+This is an unofficial NeoForge port. Please don't report its bugs to the official Wurst project.
+'''
+
+[[mixins]]
+config="wurst.mixins.json"
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+[[dependencies.wurst]]
+modId="neoforge"
+type="required"
+versionRange="[21.11.0-beta,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.wurst]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="CLIENT"
