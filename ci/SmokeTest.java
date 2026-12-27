@@ -6,6 +6,7 @@ import java.util.Set;
 import org.spongepowered.asm.mixin.MixinEnvironment;
 
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.PauseScreen;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
@@ -60,7 +61,38 @@ public final class SmokeTest implements UpdateListener
 			WurstClient.INSTANCE.getEventManager().add(UpdateListener.class,
 				new SmokeTest());
 			CreateWorldScreen.testWorld(mc, () -> log("world FAILED"));
+			Thread t = new Thread(() -> {
+				for(int i = 0; i < 20 && mc.level == null; i++)
+				{
+					try
+					{
+						Thread.sleep(4000);
+					}catch(InterruptedException e)
+					{
+						return;
+					}
+					mc.execute(SmokeTest::pressCreate);
+				}
+			});
+			t.setDaemon(true);
+			t.start();
 		}
+	}
+	
+	private static void pressCreate()
+	{
+		Minecraft mc = Minecraft.getInstance();
+		if(!(mc.screen instanceof CreateWorldScreen))
+			return;
+		
+		for(Object o : new ArrayList<Object>(mc.screen.children()))
+			if(o instanceof Button b && b.getMessage().getString()
+				.equals("Create New World"))
+			{
+				log("pressing create");
+				b.onPress(null);
+				return;
+			}
 	}
 	
 	@Override
