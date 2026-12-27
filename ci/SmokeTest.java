@@ -32,6 +32,22 @@ public final class SmokeTest implements UpdateListener
 	private ArrayList<Hack> queue;
 	private Hack current;
 	
+	private double startX;
+	private int y;
+	private double startZ;
+	
+	private void reset()
+	{
+		cmd("tp @p " + startX + " " + y + " " + startZ + " 0 5");
+	}
+	
+	private static void cmd(String command)
+	{
+		var server = Minecraft.getInstance().getSingleplayerServer();
+		server.execute(() -> server.getCommands().performPrefixedCommand(
+			server.createCommandSourceStack(), command));
+	}
+	
 	private static void log(String s)
 	{
 		System.out.println("[SMOKE] " + s);
@@ -111,40 +127,65 @@ public final class SmokeTest implements UpdateListener
 				log("in world, lan: " + mc.getSingleplayerServer()
 					.publishServer(GameType.SURVIVAL, true, 25599));
 			}
-			case 100 -> {
+			case 80 -> {
+				startX = Math.floor(mc.player.getX()) + 0.5;
+				y = (int)Math.floor(mc.player.getY());
+				startZ = Math.floor(mc.player.getZ()) + 0.5;
+				reset();
+				cmd("execute at @p run fill ~-6 ~ ~6 ~6 ~5 ~10 stone");
+				cmd("execute at @p run fill ~-4 ~1 ~8 ~-2 ~3 ~8 diamond_ore");
+				cmd("execute at @p run fill ~2 ~1 ~8 ~4 ~3 ~8 water");
+			}
+			case 160 -> {
 				log("xray on");
 				xray.setEnabled(true);
 			}
-			case 200 -> {
+			case 280 -> {
 				log("xray opacity");
 				xray.setEnabled(false);
 				Setting s = xray.getSettings().get("opacity");
 				((SliderSetting)s).setValue(0.5);
 				xray.setEnabled(true);
 			}
-			case 300 -> {
+			case 400 -> {
 				xray.setEnabled(false);
+				cmd("execute at @p run fill ~-6 ~ ~6 ~6 ~5 ~10 air");
+			}
+			case 440, 540 -> {
+				reset();
+				cmd("execute at @p run setblock ~2 ~ ~ water");
+				wurst.getHax().antiWaterPushHack.setEnabled(ticks == 540);
+			}
+			case 520, 620 -> {
+				log("AntiWaterPush " + (ticks == 620) + ": pushed "
+					+ mc.player.position().distanceTo(
+						new net.minecraft.world.phys.Vec3(startX, y, startZ))
+					+ " blocks, in water: " + mc.player.isInWater());
+				cmd("execute at @p run fill ~-12 ~ ~-12 ~12 ~ ~12 air replace water");
+				wurst.getHax().antiWaterPushHack.setEnabled(false);
+			}
+			case 700 -> {
 				log("clickgui");
 				mc.setScreen(new ClickGuiScreen(wurst.getGui()));
 			}
-			case 380 -> {
+			case 780 -> {
 				log("navigator");
 				mc.setScreen(new NavigatorMainScreen());
 			}
-			case 440 -> {
+			case 840 -> {
 				log("options");
 				mc.setScreen(new WurstOptionsScreen(null));
 			}
-			case 500 -> {
+			case 900 -> {
 				log("pause");
 				mc.setScreen(new PauseScreen(true));
 			}
-			case 520 -> {
+			case 920 -> {
 				log("inventory");
 				mc.setScreen(new InventoryScreen(mc.player));
 				wurst.getHax().invWalkHack.setEnabled(true);
 			}
-			case 540 -> {
+			case 940 -> {
 				IKeyMapping.get(mc.options.keyUp).setDown(true);
 				log("invwalk key works: " + mc.options.keyUp.isDown());
 				IKeyMapping.get(mc.options.keyUp).setDown(false);
@@ -155,7 +196,7 @@ public final class SmokeTest implements UpdateListener
 			default -> {}
 		}
 		
-		if(ticks <= 540 || ticks % 6 != 0)
+		if(ticks <= 940 || ticks % 6 != 0)
 			return;
 		
 		if(current != null)

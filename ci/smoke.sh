@@ -22,7 +22,7 @@ soundCategory_master:0.0
 O
 export LIBGL_ALWAYS_SOFTWARE=1 DISPLAY=:99
 Xvfb :99 -screen 0 1280x720x24 +extension GLX & sleep 3
-( n=0; while sleep 6; do n=$((n+1)); import -window root -quality 80 "results/screens/$(printf %03d $n).jpg" 2>/dev/null; done ) & S=$!
+( n=0; while sleep 2; do n=$((n+1)); import -window root -quality 80 "results/screens/$(printf %03d $n).jpg" 2>/dev/null; done ) & S=$!
 timeout 600 ./gradlew runClient --stacktrace > results/client.log 2>&1
 echo "exit $?" >> results/client.log
 kill $S
