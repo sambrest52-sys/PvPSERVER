@@ -10,6 +10,7 @@ import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.PauseScreen;
 import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
+import net.minecraft.world.level.GameType;
 import net.wurstclient.clickgui.screens.ClickGuiScreen;
 import net.wurstclient.events.UpdateListener;
 import net.wurstclient.hack.Hack;
@@ -105,7 +106,11 @@ public final class SmokeTest implements UpdateListener
 		
 		switch(ticks)
 		{
-			case 60 -> log("in world");
+			case 60 -> {
+				// LAN worlds don't pause when a screen is open
+				log("in world, lan: " + mc.getSingleplayerServer()
+					.publishServer(GameType.SURVIVAL, true, 25599));
+			}
 			case 100 -> {
 				log("xray on");
 				xray.setEnabled(true);
